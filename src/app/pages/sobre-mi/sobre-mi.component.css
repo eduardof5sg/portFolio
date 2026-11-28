@@ -1,0 +1,553 @@
+
+/* =====================================
+   CONTENEDOR GENERAL
+===================================== */
+
+.profile-section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 45px 24px 70px;
+    box-sizing: border-box;
+    color: #e2e8f0;
+    background: #080e19;
+  }
+  
+  /* =====================================
+     ENCABEZADOS DE SECCIÓN
+  ===================================== */
+  
+  .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    margin-bottom: 30px;
+  }
+  
+  .section-heading span {
+    flex: 1;
+    max-width: 180px;
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      #3b82f6
+    );
+  }
+  
+  .section-heading span:last-child {
+    background: linear-gradient(
+      90deg,
+      #3b82f6,
+      transparent
+    );
+  }
+  
+  .section-heading h2 {
+    margin: 0;
+    color: #f1f5f9;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-align: center;
+    white-space: nowrap;
+  }
+  
+  .section-heading h2::after {
+    content: "";
+    display: block;
+    width: 35px;
+    height: 3px;
+    margin: 9px auto 0;
+    background: #3b82f6;
+    border-radius: 10px;
+  }
+  
+  /* =====================================
+     SOBRE MÍ
+  ===================================== */
+  
+  .about-section {
+    margin-bottom: 65px;
+  }
+  
+  .about-card {
+    position: relative;
+    padding: 35px 40px;
+    background: linear-gradient(
+      135deg,
+      #111c2c,
+      #0d1624
+    );
+  
+    border: 1px solid rgba(96, 165, 250, 0.15);
+    border-radius: 18px;
+  
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  
+    transition: border-color 0.3s ease;
+  }
+  
+  .about-card:hover {
+    border-color: rgba(96, 165, 250, 0.4);
+  }
+  
+  .about-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  
+    color: #60a5fa;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+  
+    margin-bottom: 22px;
+  }
+  
+  .about-label i {
+    font-size: 19px;
+  }
+  
+  .about-text {
+    color: #aab8ca;
+    font-size: 15px;
+    line-height: 1.95;
+    text-align: justify;
+    white-space: pre-line;
+    margin: 0;
+  }
+  
+  .about-footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(148, 163, 184, 0.15);
+  }
+  
+  .about-footer span {
+    color: #60a5fa;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 8px 13px;
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    border-radius: 6px;
+    background: rgba(59, 130, 246, 0.06);
+  }
+  
+  /* =====================================
+     TECNOLOGÍAS
+  ===================================== */
+  
+  .technologies-section {
+    width: 100%;
+  }
+  
+  .tech-group {
+    margin-bottom: 38px;
+  }
+  
+  /* CABECERA DE CATEGORÍA */
+  
+  .tech-group-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+  
+    border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+  }
+  
+  .tech-title-icon {
+    width: 43px;
+    height: 43px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    color: #60a5fa;
+    font-size: 20px;
+  
+    background: rgba(59, 130, 246, 0.12);
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    border-radius: 12px;
+  }
+  
+  .tech-group-title h3 {
+    color: #f1f5f9;
+    font-size: 17px;
+    font-weight: 800;
+    margin: 0 0 4px;
+    text-transform: capitalize;
+  }
+  
+  .tech-group-title p {
+    color: #64748b;
+    font-size: 12px;
+    margin: 0;
+  }
+  
+  /* =====================================
+     GRID DE TECNOLOGÍAS
+  ===================================== */
+  
+  .tech-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 16px;
+  }
+  
+  /* TARJETAS */
+  
+  .tech-card {
+    min-height: 145px;
+    padding: 20px 12px;
+  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+  
+    background: linear-gradient(
+      145deg,
+      #142237,
+      #101a2a
+    );
+  
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    border-radius: 15px;
+  
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  
+    transition:
+      transform 0.3s ease,
+      background 0.3s ease,
+      border-color 0.3s ease,
+      box-shadow 0.3s ease;
+  
+    cursor: default;
+  }
+  
+  /* IMÁGENES */
+  
+  .tech-card img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+  }
+  
+  /* NOMBRES */
+  
+  .tech-card p {
+    color: #cbd5e1;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    margin: 0;
+  }
+  
+  /* EFECTO HOVER */
+  
+  .tech-card:hover {
+    transform: translateY(-7px);
+  
+    background: linear-gradient(
+      145deg,
+      #1b3555,
+      #13253c
+    );
+  
+    border-color: rgba(59, 130, 246, 0.65);
+  
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.15);
+  }
+  
+  .tech-card:hover img {
+    transform: scale(1.12);
+  }
+  
+  .tech-card:hover p {
+    color: #60a5fa;
+  }
+  
+  /* =====================================
+     RESPONSIVE TABLET
+  ===================================== */
+  
+  @media (max-width: 768px) {
+  
+    .profile-section {
+      padding: 35px 18px 55px;
+    }
+  
+    .tech-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+  
+    .about-card {
+      padding: 28px;
+    }
+  
+    .about-text {
+      font-size: 14px;
+    }
+  
+    .tech-card {
+      min-height: 130px;
+    }
+  
+  }
+  
+  /* =====================================
+     RESPONSIVE MÓVIL
+  ===================================== */
+  
+  @media (max-width: 480px) {
+  
+    .profile-section {
+      padding: 30px 14px 45px;
+    }
+  
+    .section-heading {
+      gap: 12px;
+      margin-bottom: 23px;
+    }
+  
+    .section-heading h2 {
+      font-size: 21px;
+    }
+  
+    .about-section {
+      margin-bottom: 48px;
+    }
+  
+    .about-card {
+      padding: 23px 19px;
+      border-radius: 14px;
+    }
+  
+    .about-text {
+      font-size: 13px;
+      line-height: 1.85;
+      text-align: left;
+    }
+  
+    .about-footer {
+      gap: 7px;
+    }
+  
+    .about-footer span {
+      font-size: 9px;
+      padding: 7px 9px;
+    }
+  
+    .tech-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 9px;
+    }
+  
+    .tech-card {
+      min-height: 115px;
+      padding: 13px 5px;
+      gap: 12px;
+      border-radius: 12px;
+    }
+  
+    .tech-card img {
+      width: 39px;
+      height: 39px;
+    }
+  
+    .tech-card p {
+      font-size: 11px;
+    }
+  
+    .tech-title-icon {
+      width: 39px;
+      height: 39px;
+    }
+  
+  }
+
+
+/* =====================================
+   PRESENTACIÓN SOBRE MÍ
+===================================== */
+
+.about-card {
+    position: relative;
+    padding: 32px;
+    background: linear-gradient(135deg, #111c2c, #0d1624);
+    border: 1px solid rgba(96, 165, 250, 0.18);
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  }
+  
+  .about-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #60a5fa;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+  }
+  
+  .about-card h3 {
+    color: #f1f5f9;
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1.4;
+    margin: 0 0 15px;
+  }
+  
+  .about-text {
+    color: #aab8ca;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+  }
+  
+  .about-footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(148, 163, 184, 0.15);
+  }
+  
+  /* =====================================
+     TARJETAS DE HABILIDADES
+  ===================================== */
+  
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 22px;
+  }
+  
+  .skill-card {
+    padding: 24px 18px;
+    min-height: 185px;
+    background: linear-gradient(145deg, #142237, #101a2a);
+    border: 1px solid rgba(148, 163, 184, 0.13);
+    border-radius: 15px;
+    transition: all 0.3s ease;
+  }
+  
+  .skill-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #60a5fa;
+    font-size: 22px;
+    background: rgba(59, 130, 246, 0.12);
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    border-radius: 12px;
+    margin-bottom: 18px;
+    transition: all 0.3s ease;
+  }
+  
+  .skill-card h3 {
+    color: #f1f5f9;
+    font-size: 15px;
+    font-weight: 800;
+    margin: 0 0 10px;
+  }
+  
+  .skill-card p {
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0;
+  }
+  
+  .skill-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(59, 130, 246, 0.6);
+    background: linear-gradient(145deg, #1b3555, #13253c);
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.13);
+  }
+  
+  .skill-card:hover .skill-icon {
+    background: #2563eb;
+    color: white;
+    transform: scale(1.08);
+  }
+  
+  /* =====================================
+     RESPONSIVE
+  ===================================== */
+  
+  @media (max-width: 900px) {
+    .skills-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .about-card {
+      padding: 23px 19px;
+    }
+  
+    .about-card h3 {
+      font-size: 21px;
+    }
+  
+    .about-text {
+      font-size: 13px;
+    }
+  
+    .skills-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+  
+    .skill-card {
+      padding: 17px 13px;
+      min-height: 175px;
+    }
+  
+    .skill-card h3 {
+      font-size: 13px;
+    }
+  
+    .skill-card p {
+      font-size: 11px;
+    }
+  }
+  
+  
+  /* =====================================
+     ACCESIBILIDAD
+  ===================================== */
+  
+  @media (prefers-reduced-motion: reduce) {
+  
+    .tech-card,
+    .tech-card img,
+    .about-card {
+      transition: none;
+    }
+  
+    .tech-card:hover {
+      transform: none;
+    }
+  
+  }
+  

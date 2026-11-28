@@ -1,0 +1,94 @@
+<section class="projects-section">
+
+  <div class="section-heading">
+    <span></span>
+    <h2>Proyectos</h2>
+    <span></span>
+  </div>
+
+  <p class="projects-intro">
+    Una selección de proyectos en los que convierto ideas en soluciones digitales.
+  </p>
+
+  <div class="projects-grid">
+
+    <article class="project-card" *ngFor="let item of data">
+
+      <div class="project-image">
+        <img [src]="item.img" [alt]="'Vista previa de ' + item.nombre">
+
+        <div class="project-image-overlay">
+          <span>PROYECTO</span>
+        </div>
+      </div>
+
+      <div class="project-content">
+
+        <div class="project-info">
+          <span class="project-category">DESARROLLO WEB</span>
+          <h3>{{ item.nombre }}</h3>
+        </div>
+
+        <div class="project-actions">
+          <button
+            type="button"
+            class="project-button project-button-secondary"
+            (click)="abrirModal1(item)">
+            <i class="bi bi-info-circle"></i>
+            Detalles
+          </button>
+
+          <button
+            type="button"
+            class="project-button project-button-primary"
+            (click)="redirectDeploy(item.deploy)">
+            Visitar web
+            <i class="bi bi-arrow-up-right"></i>
+          </button>
+        </div>
+
+      </div>
+    </article>
+
+  </div>
+
+  <!-- MODAL -->
+  <div
+    *ngIf="mostrar"
+    class="project-modal"
+    (click)="cerrarModal1()">
+
+    <div
+      class="project-modal-content"
+      (click)="$event.stopPropagation()">
+
+      <button
+        type="button"
+        class="modal-close"
+        aria-label="Cerrar"
+        (click)="cerrarModal1()">
+        <i class="bi bi-x-lg"></i>
+      </button>
+
+      <div class="modal-heading">
+        <span class="modal-label">DETALLES DEL PROYECTO</span>
+        <h2>{{ itemSeleccionado?.nombre }}</h2>
+      </div>
+
+      <div class="modal-divider"></div>
+
+      <p class="modal-description">
+        {{ itemSeleccionado?.info }}
+      </p>
+
+      <div class="modal-footer">
+        <span>
+          <i class="bi bi-code-slash"></i>
+          Desarrollo web
+        </span>
+      </div>
+
+    </div>
+  </div>
+
+</section>

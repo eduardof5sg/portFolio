@@ -1,0 +1,232 @@
+
+/* ==============================
+   PORTFOLIO HERO
+============================== */
+
+.portfolio-hero {
+  width: 100%;
+  min-height: 580px;
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #080e19;
+  box-sizing: border-box;
+}
+
+/* ==============================
+   IMAGEN PRINCIPAL
+============================== */
+
+.hero-image {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  min-height: 530px;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #101a2b;
+  isolation: isolate;
+}
+
+.hero-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+}
+
+/* CAPA OSCURA */
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(5, 12, 25, 0.96) 0%,
+    rgba(5, 12, 25, 0.82) 45%,
+    rgba(5, 12, 25, 0.25) 100%
+  );
+}
+
+/* ==============================
+   PRESENTACIÓN
+============================== */
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 9%;
+  transform: translateY(-50%);
+  color: #ffffff;
+  max-width: 600px;
+}
+
+.hero-greeting {
+  display: block;
+  color: #60a5fa;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  margin-bottom: 15px;
+}
+
+.hero-content h1 {
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 800;
+  letter-spacing: -3px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.hero-content h1 span {
+  color: #3b82f6;
+}
+
+.hero-divider {
+  width: 75px;
+  height: 4px;
+  background: #3b82f6;
+  margin: 22px 0;
+  border-radius: 10px;
+}
+
+.hero-content h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #dbeafe;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.hero-description {
+  font-size: 16px;
+  color: #aab8ca;
+  line-height: 1.7;
+}
+
+/* ==============================
+   DISPONIBILIDAD
+============================== */
+
+.availability {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.availability-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 12px #22c55e;
+}
+
+/* ==============================
+   REDES SOCIALES
+============================== */
+
+.hero-socials {
+  position: absolute;
+  bottom: 35px;
+  left: 9%;
+  display: flex;
+  gap: 12px;
+}
+
+.hero-socials button {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.07);
+  color: #ffffff;
+  font-size: 19px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-socials button:hover {
+  background: #3b82f6;
+  border-color: #3b82f6;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(59,130,246,0.25);
+}
+
+/* ==============================
+   ÍNDICE
+============================== */
+
+.hero-index {
+  position: absolute;
+  right: 35px;
+  bottom: 43px;
+  color: #94a3b8;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.hero-index span {
+  color: #60a5fa;
+  font-weight: 800;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 640px) {
+
+  .portfolio-hero {
+    padding: 12px;
+    min-height: 500px;
+  }
+
+  .hero-image {
+    min-height: 475px;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(5,12,25,0.95),
+      rgba(5,12,25,0.65)
+    );
+  }
+
+  .hero-content {
+    left: 7%;
+    right: 5%;
+  }
+
+  .hero-content h1 {
+    font-size: 43px;
+    letter-spacing: -2px;
+  }
+
+  .hero-content h2 {
+    font-size: 16px;
+  }
+
+  .hero-socials {
+    left: 7%;
+    bottom: 28px;
+  }
+
+  .hero-index {
+    display: none;
+  }
+
+}
+
