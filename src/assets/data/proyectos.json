@@ -1,58 +1,63 @@
 [
        {
-              "id": "001",
-              "nombre": "proyecto FindUrMeal",
-              "deploy": "https://versumoda.netlify.app/",
-              "img": "assets/images/proyectos/versus.jpg",
-              "lenguajes": "Node.js, mongoDb, jwt, Firebase, SvelteKit, TailwindCss", 
-              "info": "Proyecto VersuModa en ejecución, una boutique ubicada en el barrio de Carabanchel. Esta plataforma ha sido creada con el propósito de brindar a los clientes una experiencia accesible y atractiva para explorar el catálogo actual, descubrir nuevas colecciones y aprovechar las rebajas. VersuModa busca fortalecer la presencia digital de la boutique, facilitando la conexión directa con sus clientes y promoviendo sus productos de manera dinámica y actualizada."
-
-       
-               
-             },
-       {
-       "id": "002",
-       "nombre": "proyecto FindUrMeal",
-       "url": "https://github.com/eduardof5sg/findyourMeal",
-       "deploy": "https://findurmeal.netlify.app/bares/67b85b97c99ea50970a10951",
-       "img": "assets/images/proyectos/find.jpg",
-       "lenguajes": "Node.js, mongoDb, jwt, Firebase, SvelteKit, TailwindCss", 
-       "info": "Plataforma web diseñada para localizar y organizar bares por código postal, ofreciendo una experiencia clara y visualmente atractiva. Permite a los usuarios explorar la carta digital y el menú de cada establecimiento de forma detallada, intuitiva y adaptada completamente a dispositivos móviles. El sistema está desarrollado con SvelteKit, cuenta con una base de datos estructurada en mongoDb, almacenamiento de recursos multimedia en Firebase Storage y un servidor optimizado para ofrecer rendimiento y escalabilidad. Ideal para clientes que desean consultar fácilmente la oferta gastronómica local y para negocios que buscan mayor visibilidad digital."
-
-        
-      },
-       {
-       "id": "003",
-       "nombre": "proyecto BarberMap",
-       "url": "https://github.com/devSinergy/barberMap-client",
-       "deploy": "https://barbermap.netlify.app/barbershops?codigoPostal=28019",
-       "img": "assets/images/proyectos/barber.jpg",
-       "lenguajes": "Node.js, mongoDb, jwt, Firebase, SvelteKit, TailwindCss", 
-       "info": "Plataforma web especializada en la gestión de citas para barberías y peluquerías locales, que requiere registro previo para garantizar reservas reales y evitar citas ficticias. Ofrece información detallada del establecimiento, incluyendo ubicación, lista de servicios con precios y galerías de imágenes, facilitando una experiencia completa y confiable para los usuarios."
-
-        
-      },
-
-    {
-        "id": "004",
-        "nombre": "proyecto IX - Proyecto Full Stack",
-        "url": "https://github.com/ScouzPro/Scoutify",
-        "deploy": "0",
-        "img": "assets/images/proyectos/proyecto9.png",
-        "lenguajes": "Angular,NodeJs, javaScript, TypeScript", 
-        "info": "Este es un proyecto llevado de html y css a react"
-         
+         "id": "001",
+         "nombre": "PredictPro - Análisis Deportivo",
+         "deploy": "https://predictpr0z.netlify.app/",
+         "img": "assets/images/proyectos/predict.jpg",
+         "lenguajes": "SvelteKit, Node.js, Express, MongoDB, JavaScript",
+         "info": "Plataforma web de analisis deportivo orientada al fútbol que estudia el rendimiento histórico de los equipos y sus jugadores para generar probabilidades estadísticas sobre próximos encuentros. Combina el nivel de los clubes, sus resultados anteriores y su comportamiento frente a diferentes estilos defensivos. Incluye análisis de goles, resultados, córners y estadísticas individuales de jugadores. Una herramienta de entretenimiento que transforma datos deportivos en información visual para comprender mejor cada enfrentamiento."
        },
-{
-       "id": "004",
-       "nombre": "proyecto VIII - Crud",
-        "url": "https://github.com/eduardof5sg/vueBlog",
-        "deploy": "https://angularbloog.netlify.app/",
-        "img": "assets/images/proyectos/proyecto8.png",
-        "lenguajes": "Angular,NodeJs, javaScript, TypeScript", 
-        "info": "Este es un proyecto llevado de html y css a react"
-         
- }
- 
-]
+       {
+         "id": "002",
+         "nombre": "Donde Ale - Plataforma Web",
+         "deploy": "https://dond-ale.netlify.app/",
+         "img": "assets/images/proyectos/dondale.jpg",
+         "lenguajes": "Desarrollo Web, JavaScript, HTML, CSS",
+         "info": "Proyecto web desarrollado para ofrecer una experiencia digital accesible y atractiva, facilitando a los usuarios la consulta de información y contenidos de forma visual, intuitiva y adaptada a diferentes dispositivos."
+       },
+       {
+         "id": "003",
+         "nombre": "VersuModa - Boutique Online",
+         "deploy": "https://versumoda.netlify.app/",
+         "img": "assets/images/proyectos/versus.jpg",
+         "lenguajes": "Node.js, MongoDB, JWT, Firebase, SvelteKit, Tailwind CSS",
+         "info": "Proyecto VersuModa en ejecución, una boutique ubicada en el barrio de Carabanchel. Esta plataforma ha sido creada con el propósito de brindar a los clientes una experiencia accesible y atractiva para explorar el catálogo actual, descubrir nuevas colecciones y aprovechar las rebajas. VersuModa busca fortalecer la presencia digital de la boutique, facilitando la conexión directa con sus clientes y promoviendo sus productos de manera dinámica y actualizada."
+       },
+       {
+         "id": "004",
+         "nombre": "FindUrMeal",
+         "url": "https://github.com/eduardof5sg/findyourMeal",
+         "deploy": "https://findurmeal.netlify.app/bares/67b85b97c99ea50970a10951",
+         "img": "assets/images/proyectos/find.jpg",
+         "lenguajes": "Node.js, MongoDB, JWT, Firebase, SvelteKit, Tailwind CSS",
+         "info": "Plataforma web diseñada para localizar y organizar bares por código postal, ofreciendo una experiencia clara y visualmente atractiva. Permite a los usuarios explorar la carta digital y el menú de cada establecimiento de forma detallada, intuitiva y adaptada completamente a dispositivos móviles. El sistema está desarrollado con SvelteKit, cuenta con una base de datos estructurada en MongoDB, almacenamiento de recursos multimedia en Firebase Storage y un servidor optimizado para ofrecer rendimiento y escalabilidad. Ideal para clientes que desean consultar fácilmente la oferta gastronómica local y para negocios que buscan mayor visibilidad digital."
+       },
+       {
+         "id": "005",
+         "nombre": "BarberMap",
+         "url": "https://github.com/devSinergy/barberMap-client",
+         "deploy": "https://barbermap.netlify.app/barbershops?codigoPostal=28019",
+         "img": "assets/images/proyectos/barber.jpg",
+         "lenguajes": "Node.js, MongoDB, JWT, Firebase, SvelteKit, Tailwind CSS",
+         "info": "Plataforma web especializada en la gestión de citas para barberías y peluquerías locales, que requiere registro previo para garantizar reservas reales y evitar citas ficticias. Ofrece información detallada del establecimiento, incluyendo ubicación, lista de servicios con precios y galerías de imágenes, facilitando una experiencia completa y confiable para los usuarios."
+       },
+       {
+         "id": "006",
+         "nombre": "Scoutify - Proyecto Full Stack",
+         "url": "https://github.com/ScouzPro/Scoutify",
+         "deploy": "0",
+         "img": "assets/images/proyectos/proyecto9.png",
+         "lenguajes": "Angular, Node.js, JavaScript, TypeScript",
+         "info": "Proyecto Full Stack desarrollado para explorar e implementar funcionalidades de una aplicación web moderna."
+       },
+       {
+         "id": "007",
+         "nombre": "VueBlog - CRUD",
+         "url": "https://github.com/eduardof5sg/vueBlog",
+         "deploy": "https://angularbloog.netlify.app/",
+         "img": "assets/images/proyectos/proyecto8.png",
+         "lenguajes": "Angular, Node.js, JavaScript, TypeScript",
+         "info": "Aplicación web orientada a la gestión de contenidos mediante operaciones CRUD, permitiendo crear, consultar, modificar y eliminar información."
+       }
+     ]
  
